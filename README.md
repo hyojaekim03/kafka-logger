@@ -1,4 +1,9 @@
-Here's the full runbook for this project:
+## Project Description
+
+A Kafka-backed distributed logging pipeline that simulates multi-service log production and fans messages out to three independent consumers: a colorized console printer, a per-service rotating file
+  sink (WARNING+ only), and a SQLite database sink — all running concurrently via separate consumer groups.
+
+## Here's the full runbook for this project:
 
   Prerequisites
 
